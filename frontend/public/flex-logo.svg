@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Brain outline -->
+  <path d="M60 85 C55 90 48 92 42 88 C36 84 33 77 35 70 C30 68 26 63 27 57 C28 51 33 47 38 47 C37 41 40 35 46 33 C52 31 58 34 60 39 C62 34 68 31 74 33 C80 35 83 41 82 47 C87 47 92 51 93 57 C94 63 90 68 85 70 C87 77 84 84 78 88 C72 92 65 90 60 85Z" stroke="#2d2d3a" stroke-width="3.5" stroke-linejoin="round" fill="white"/>
+  <!-- Brain groove -->
+  <path d="M60 39 C60 52 60 65 60 85" stroke="#2d2d3a" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Left wrinkles -->
+  <path d="M44 52 C48 55 46 60 42 62" stroke="#2d2d3a" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M41 65 C45 67 46 72 43 75" stroke="#2d2d3a" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <!-- Right wrinkles -->
+  <path d="M76 52 C72 55 74 60 78 62" stroke="#2d2d3a" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M79 65 C75 67 74 72 77 75" stroke="#2d2d3a" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <!-- Stem -->
+  <path d="M60 85 L60 92" stroke="#2d2d3a" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Neural network lines from brain -->
+  <line x1="60" y1="47" x2="60" y2="22" stroke="#2d2d3a" stroke-width="2" stroke-linecap="round"/>
+  <line x1="60" y1="30" x2="42" y2="18" stroke="#2d2d3a" stroke-width="2" stroke-linecap="round"/>
+  <line x1="60" y1="30" x2="78" y2="18" stroke="#2d2d3a" stroke-width="2" stroke-linecap="round"/>
+  <line x1="60" y1="22" x2="48" y2="10" stroke="#2d2d3a" stroke-width="2" stroke-linecap="round"/>
+  <line x1="60" y1="22" x2="72" y2="10" stroke="#2d2d3a" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Dots - Google colors -->
+  <!-- Red dot left -->
+  <circle cx="42" cy="18" r="5" fill="#EA4335" stroke="white" stroke-width="1.5"/>
+  <!-- Blue dot center-left -->
+  <circle cx="48" cy="10" r="5" fill="#4285F4" stroke="white" stroke-width="1.5"/>
+  <!-- Yellow dot center top -->
+  <circle cx="60" cy="22" r="5" fill="#FBBC04" stroke="white" stroke-width="1.5"/>
+  <!-- Green dot right -->
+  <circle cx="78" cy="18" r="5" fill="#34A853" stroke="white" stroke-width="1.5"/>
+  <!-- Yellow dot center hub -->
+  <circle cx="60" cy="30" r="5" fill="#FBBC04" stroke="white" stroke-width="1.5"/>
+  <!-- Blue dot right side -->
+  <circle cx="72" cy="10" r="5" fill="#4285F4" stroke="white" stroke-width="1.5"/>
+</svg>

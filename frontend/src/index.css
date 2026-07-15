@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-primary: #1a3557;
+  --color-navy: #1a3557;
+  --color-navy-dark: #112540;
+  --color-navy-light: #234b7a;
+  --color-secondary: #7c3aed;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+  
+  --shadow-card: 0 1px 3px rgba(0,0,0,0.05), 0 1px 2px rgba(0,0,0,0.1);
+  --shadow-deep: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+@layer utilities {
+  .ai-gradient {
+    background: linear-gradient(135deg, #1a3557 0%, #234b7a 100%);
+  }
+  .glass {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+  }
+}
+
+@layer base {
+  body {
+    @apply text-gray-900 antialiased;
+    background-color: #f8f9fb;
+  }
+}
+
+/* ── Email content rendering ──────────────────── */
+.email-content {
+  font-family: "Inter", sans-serif;
+  color: #1e293b;
+  line-height: 1.75;
+}
+
+.email-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.email-content a {
+  color: #1a3557;
+  text-decoration: underline;
+  text-decoration-color: #93c5fd;
+}
+
+.email-content a:hover {
+  color: #234b7a;
+}
+
+.email-content blockquote {
+  border-left: 3px solid #e2e8f0;
+  padding-left: 1rem;
+  color: #64748b;
+  margin: 0.75rem 0;
+}
+
+.email-content table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 0.5rem 0;
+}
+
+.email-content td,
+.email-content th {
+  border: 1px solid #e2e8f0;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+}
+
+.email-content p {
+  margin-bottom: 1em;
+}
+
+.email-content ul {
+  list-style-type: disc;
+  margin-bottom: 1em;
+  padding-left: 2em;
+}
+
+.email-content ol {
+  list-style-type: decimal;
+  margin-bottom: 1em;
+  padding-left: 2em;
+}
+
+.email-content li {
+  margin-bottom: 0.25em;
+}
+
+/* ── Custom scrollbar ─────────────────────────── */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* ── Animations ───────────────────────────────── */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.2s ease-out forwards;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.animate-slide-up {
+  animation: slideUp 0.25s ease-out forwards;
+}
